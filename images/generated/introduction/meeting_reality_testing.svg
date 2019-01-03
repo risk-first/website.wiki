@@ -193,17 +193,19 @@
     <g class="risk"
                                                           >
       
-      <g debug="position: ; horiz: CENTER; vert: TOP; sizing: MINIMIZE; layout: null; d-bounds: [1046.0,82.0] [25.0,31.0]; " kite9-elem="code" transform="translate(61.0,13.0)"
+      <g debug="position: ; horiz: CENTER; vert: TOP; sizing: MINIMIZE; layout: null; d-bounds: [1033.0,82.0] [51.0,31.0]; " kite9-elem="code" transform="translate(48.0,13.0)"
                                                             >
     <g class="code-label-front"
                                                               >
-      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [1046.0,82.0] [25.0,31.0]; " kite9-elem="front" transform="translate(-4986.30419921875,1.5969390869140625)"
+      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [1033.0,82.0] [51.0,31.0]; " kite9-elem="front" transform="translate(-4974.55322265625,1.5969390869140625)"
                                                                 ><g font-family="'gothic'" font-size="25.3333px"
-                                                                  ><text x="4985.9663" xml:space="preserve" y="23.8848" stroke="none"
+                                                                  ><text x="4972.335" xml:space="preserve" y="23.8848" stroke="none"
                                                                     ><tspan
-                                                                      >S</tspan
+                                                                      >D</tspan
                                                                       ><tspan
-                                                                      >h</tspan
+                                                                      >-</tspan
+                                                                      ><tspan
+                                                                      >Sh</tspan
                                                                     ></text
                                                                   ></g
                                                                 ></g

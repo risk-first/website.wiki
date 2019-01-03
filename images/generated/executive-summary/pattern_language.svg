@@ -39,7 +39,7 @@
                 >
     <g class="code-label-front"
                   >
-      <g debug="position: ; horiz: CENTER; vert: TOP; d-bounds: [79.0,66.0] [94.0,31.0]; " kite9-elem="front" transform="translate(-4952.5244140625,1.5969390869140625)"
+      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [79.0,66.0] [94.0,31.0]; " kite9-elem="front" transform="translate(-4952.5244140625,1.5969390869140625)"
                     ><g font-family="'gothic'" font-size="25.3333px"
                       ><text x="4951.1392" xml:space="preserve" y="23.8848" stroke="none"
                         ><tspan
@@ -74,7 +74,7 @@
                       >
     <g class="title-label-front"
                         >
-      <g debug="position: ; horiz: CENTER; vert: BOTTOM; d-bounds: [74.0,189.0] [104.0,37.0]; " kite9-elem="front" transform="translate(-4948.265625,1.0085935592651367)"
+      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [74.0,189.0] [104.0,37.0]; " kite9-elem="front" transform="translate(-4948.265625,1.0085935592651367)"
                           ><g font-family="'gothic'" font-size="16px"
                             ><text x="4965.8359" xml:space="preserve" y="15.0852" stroke="none"
                               ><tspan
@@ -148,7 +148,7 @@
                                           >
     <g class="title-label-front"
                                             >
-      <g debug="position: ; horiz: LEFT; vert: BOTTOM; d-bounds: [416.0,137.0] [62.0,19.0]; " kite9-elem="front" transform="translate(-4968.921875,1.0085935592651367)"
+      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [416.0,137.0] [62.0,19.0]; " kite9-elem="front" transform="translate(-4968.921875,1.0085935592651367)"
                                               ><g font-family="'gothic'" font-size="16px"
                                                 ><text x="4967.5312" xml:space="preserve" y="15.0852" stroke="none"
                                                   ><tspan
@@ -220,7 +220,7 @@
                                                               >
     <g class="code-label-front"
                                                                 >
-      <g debug="position: ; horiz: CENTER; vert: TOP; d-bounds: [796.0,66.0] [40.0,31.0]; " kite9-elem="front" transform="translate(-4980.81884765625,1.5969390869140625)"
+      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [796.0,66.0] [40.0,31.0]; " kite9-elem="front" transform="translate(-4980.81884765625,1.5969390869140625)"
                                                                   ><g font-family="'gothic'" font-size="25.3333px"
                                                                     ><text x="4978.5015" xml:space="preserve" y="23.8848" stroke="none"
                                                                       ><tspan
@@ -247,7 +247,7 @@
                                                                     >
     <g class="title-label-front"
                                                                       >
-      <g debug="position: ; horiz: CENTER; vert: BOTTOM; d-bounds: [784.0,189.0] [65.0,37.0]; " kite9-elem="front" transform="translate(-4967.31884765625,1.0085935592651367)"
+      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [784.0,189.0] [65.0,37.0]; " kite9-elem="front" transform="translate(-4967.31884765625,1.0085935592651367)"
                                                                         ><g font-family="'gothic'" font-size="16px"
                                                                           ><text x="4976.2578" xml:space="preserve" y="15.0852" stroke="none"
                                                                             ><tspan
@@ -324,7 +324,7 @@
                                                                                         >
     <g class="code-label-front"
                                                                                           >
-      <g debug="position: ; horiz: CENTER; vert: TOP; d-bounds: [1142.0,66.0] [57.0,31.0]; " kite9-elem="front" transform="translate(-4970.92236328125,1.5969390869140625)"
+      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [1142.0,66.0] [57.0,31.0]; " kite9-elem="front" transform="translate(-4970.92236328125,1.5969390869140625)"
                                                                                             ><g font-family="'gothic'" font-size="25.3333px"
                                                                                               ><text x="4969.4712" xml:space="preserve" y="23.8848" stroke="none"
                                                                                                 ><tspan
@@ -351,7 +351,7 @@
                                                                                               >
     <g class="title-label-front"
                                                                                                 >
-      <g debug="position: ; horiz: CENTER; vert: BOTTOM; d-bounds: [1144.0,189.0] [52.0,37.0]; " kite9-elem="front" transform="translate(-4974.30078125,1.0085935592651367)"
+      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [1144.0,189.0] [52.0,37.0]; " kite9-elem="front" transform="translate(-4974.30078125,1.0085935592651367)"
                                                                                                   ><g font-family="'gothic'" font-size="16px"
                                                                                                     ><text x="4972.9102" xml:space="preserve" y="15.0852" stroke="none"
                                                                                                       ><tspan

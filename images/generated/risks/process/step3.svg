@@ -41,17 +41,19 @@
     <g class="risk"
                     >
       
-      <g debug="position: ; horiz: CENTER; vert: TOP; sizing: MINIMIZE; layout: null; d-bounds: [157.0,108.0] [22.0,31.0]; " kite9-elem="code" transform="translate(62.0,13.0)"
+      <g debug="position: ; horiz: CENTER; vert: TOP; sizing: MINIMIZE; layout: null; d-bounds: [146.0,108.0] [45.0,31.0]; " kite9-elem="code" transform="translate(51.0,13.0)"
                       >
     <g class="code-label-front"
                         >
-      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [157.0,108.0] [22.0,31.0]; " kite9-elem="front" transform="translate(-4988.63623046875,1.5969390869140625)"
+      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [146.0,108.0] [45.0,31.0]; " kite9-elem="front" transform="translate(-4977.98583984375,1.5969390869140625)"
                           ><g font-family="'gothic'" font-size="25.3333px"
-                            ><text x="4988.2983" xml:space="preserve" y="23.8848" stroke="none"
+                            ><text x="4975.7676" xml:space="preserve" y="23.8848" stroke="none"
                               ><tspan
-                                >S</tspan
+                                >D</tspan
                                 ><tspan
-                                >T</tspan
+                                >-</tspan
+                                ><tspan
+                                >St</tspan
                               ></text
                             ></g
                           ></g

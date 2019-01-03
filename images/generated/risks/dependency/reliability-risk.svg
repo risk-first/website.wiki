@@ -165,14 +165,20 @@
     <g class="risk"
                                         >
       
-      <g debug="position: ; horiz: CENTER; vert: TOP; sizing: MINIMIZE; layout: null; d-bounds: [584.0,82.0] [11.0,31.0]; " kite9-elem="code" transform="translate(68.0,13.0)"
+      <g debug="position: ; horiz: CENTER; vert: TOP; sizing: MINIMIZE; layout: null; d-bounds: [570.0,82.0] [38.0,31.0]; " kite9-elem="code" transform="translate(54.0,13.0)"
                                           >
     <g class="code-label-front"
                                             >
-      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [584.0,82.0] [11.0,31.0]; " kite9-elem="front" transform="translate(-4994.62939453125,1.5969390869140625)"
+      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [570.0,82.0] [38.0,31.0]; " kite9-elem="front" transform="translate(-4980.89892578125,1.5969390869140625)"
                                               ><g font-family="'gothic'" font-size="25.3333px"
-                                                ><text x="4992.312" xml:space="preserve" y="23.8848" stroke="none"
-                                                  >R</text
+                                                ><text x="4978.6807" xml:space="preserve" y="23.8848" stroke="none"
+                                                  ><tspan
+                                                    >D</tspan
+                                                    ><tspan
+                                                    >-</tspan
+                                                    ><tspan
+                                                    >R</tspan
+                                                  ></text
                                                 ></g
                                               ></g
                                               >

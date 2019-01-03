@@ -40,14 +40,20 @@
     <g class="risk"
                   >
       
-      <g debug="position: ; horiz: CENTER; vert: TOP; sizing: MINIMIZE; layout: null; d-bounds: [144.0,82.0] [10.0,31.0]; " kite9-elem="code" transform="translate(75.0,13.0)"
+      <g debug="position: ; horiz: CENTER; vert: TOP; sizing: MINIMIZE; layout: null; d-bounds: [120.0,82.0] [58.0,31.0]; " kite9-elem="code" transform="translate(51.0,13.0)"
                     >
     <g class="code-label-front"
                       >
-      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [144.0,82.0] [10.0,31.0]; " kite9-elem="front" transform="translate(-4994.994140625,1.5969390869140625)"
+      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [120.0,82.0] [58.0,31.0]; " kite9-elem="front" transform="translate(-4971.75146484375,1.5969390869140625)"
                         ><g font-family="'gothic'" font-size="25.3333px"
-                          ><text x="4992.7266" xml:space="preserve" y="23.8848" stroke="none"
-                            >B</text
+                          ><text x="4969.5332" xml:space="preserve" y="23.8848" stroke="none"
+                            ><tspan
+                              >D</tspan
+                              ><tspan
+                              >-</tspan
+                              ><tspan
+                              >Sw</tspan
+                            ></text
                           ></g
                         ></g
                         >
@@ -276,17 +282,19 @@
     <g class="risk"
                                                                                   >
       
-      <g debug="position: ; horiz: CENTER; vert: TOP; sizing: MINIMIZE; layout: null; d-bounds: [1045.0,82.0] [25.0,31.0]; " kite9-elem="code" transform="translate(61.0,13.0)"
+      <g debug="position: ; horiz: CENTER; vert: TOP; sizing: MINIMIZE; layout: null; d-bounds: [1035.0,82.0] [46.0,31.0]; " kite9-elem="code" transform="translate(51.0,13.0)"
                                                                                     >
     <g class="code-label-front"
                                                                                       >
-      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [1045.0,82.0] [25.0,31.0]; " kite9-elem="front" transform="translate(-4987.2099609375,1.5969390869140625)"
+      <g debug="position: ; horiz: CENTER; vert: CENTER; d-bounds: [1035.0,82.0] [46.0,31.0]; " kite9-elem="front" transform="translate(-4977.1259765625,1.5969390869140625)"
                                                                                         ><g font-family="'gothic'" font-size="25.3333px"
-                                                                                          ><text x="4985.2554" xml:space="preserve" y="23.8848" stroke="none"
+                                                                                          ><text x="4974.9077" xml:space="preserve" y="23.8848" stroke="none"
                                                                                             ><tspan
-                                                                                              >I</tspan
+                                                                                              >F</tspan
                                                                                               ><tspan
-                                                                                              >m</tspan
+                                                                                              >-</tspan
+                                                                                              ><tspan
+                                                                                              >Im</tspan
                                                                                             ></text
                                                                                           ></g
                                                                                         ></g
