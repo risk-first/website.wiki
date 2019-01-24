@@ -1,1 +1,1 @@
-Currently, all articles authored by [Rob Moffat](https://github.com/robmoffat)
+Please note this content has now been migrated to **GitHub Pages**.  Please follow this link: [https://riskfirst.org/Authors](https://riskfirst.org/Authors).
