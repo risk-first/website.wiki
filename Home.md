@@ -38,7 +38,7 @@ Although this is a [Wiki](https://en.wikipedia.org/wiki/Wiki), it's not meant to
 
 ## Main Bookmarks
 
-- [Introduction](https://riskfirst.org/A-Simple-Scenario) 
+- [Introduction](https://riskfirst.org/A-Simple-Scenario)  (Start here, on the riskfirst.org website)
 - [The Risk Landscape](https://riskfirst.org/Risk-Landscape)
 - [Glossary](https://riskfirst.org/Glossary)
 - [Glossary Of Risk Types](https://riskfirst.org/Glossary-Of-Risk-Types)
