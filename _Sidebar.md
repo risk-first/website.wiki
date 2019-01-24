@@ -4,7 +4,7 @@
 
 - **[Home](https://riskfirst.org)**
 - **[Quick Summary](https://riskfirst.org/Quick-Summary)**
-- **[Contributing](https://riskfirst.org/Contributing)**
+- **[Contributing](https://github.com/risk-first/website/blob/master/CONTRIBUTING.md)**
 - **[A Simple Scenario](https://riskfirst.org/A-Simple-Scenario)**
 - **[The Risk Landscape](https://riskfirst.org/Risk-Landscape)**
 - **[Discussion](https://github.com/orgs/risk-first/teams/risk-first-team)**
