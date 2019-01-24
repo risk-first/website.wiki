@@ -13,12 +13,16 @@ Hopefully, after reading through some of the articles here, you'll come away wit
 - A new way to look at the software development process: it's an exercise in managing different kinds of risk.
 - The tools to help you decide when a methodology is _letting you down_, and the vocabulary to argue for when it's a good idea to deviate from it.
 
+## Migration
+
+_This wiki is now migrated to use **GitHub Pages**.  You can access all the material at its new canonical location [https://riskfirst.org](https://riskfirst.org)._
+
 ## Questions Answered
 
-- [Risk-First is a Pattern Language (think Design Patterns, or TVTropes)](A-Pattern-Language)
-- ["Software Development Is All About Risk" - Kent Beck](All-About-Risk)
-- [Who Is This For?](Audience)
-- [Quick, High-Level Summary](Quick-Summary)
+- [Risk-First is a Pattern Language (think Design Patterns, or TVTropes)](https://riskfirst.org/A-Pattern-Language)
+- ["Software Development Is All About Risk" - Kent Beck](https://riskfirst.org/All-About-Risk)
+- [Who Is This For?](https://riskfirst.org/Audience)
+- [Quick, High-Level Summary](https://riskfirst.org/Quick-Summary)
 
 ## Contributing
 
@@ -30,10 +34,6 @@ Although this is a [Wiki](https://en.wikipedia.org/wiki/Wiki), it's not meant to
 - **"Star"ing the project**: this will cause you to be invited to join the Risk-First organisation
 
 [List of Contributors](Contributors)
-
-## Migration
-
-_This wiki is now migrated to use **GitHub Pages**.  You can access all the material at its new canonical location [https://riskfirst.org](https://riskfirst.org).
 
 ## Table of Contents
 
