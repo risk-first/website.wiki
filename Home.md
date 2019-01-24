@@ -31,72 +31,76 @@ Although this is a [Wiki](https://en.wikipedia.org/wiki/Wiki), it's not meant to
 
 [List of Contributors](Contributors)
 
+## Migration
+
+_This wiki is now migrated to use **GitHub Pages**.  You can access all the material at its new canonical location [https://riskfirst.org](https://riskfirst.org).
+
 ## Table of Contents
 
 ### Part 1: Introduction
 
 Some easy-to-digest ideas that will set the scene for examining the practices later.
 
- - [A Simple Scenario](A-Simple-Scenario)
- - [Development Process](Development-Process)
- - [Meeting Reality](Meeting-Reality)
- - [It's Just Risk](Just-Risk)
- - [Evaluating Risk](Evaluating-Risk)
- - [Cadence](Cadence)
- - [De-Risking](De-Risking)
- - [A Conversation](A-Conversation)
- - [One Size Fits No One](One-Size-Fits-No-One)
+ - [A Simple Scenario](https://riskfirst.org/A-Simple-Scenario)
+ - [Development Process](https://riskfirst.org/Development-Process)
+ - [Meeting Reality](https://riskfirst.org/Meeting-Reality)
+ - [It's Just Risk](https://riskfirst.org/Just-Risk)
+ - [Evaluating Risk](https://riskfirst.org/Evaluating-Risk)
+ - [Cadence](https://riskfirst.org/Cadence)
+ - [De-Risking](https://riskfirst.org/De-Risking)
+ - [A Conversation](https://riskfirst.org/A-Conversation)
+ - [One Size Fits No One](https://riskfirst.org/One-Size-Fits-No-One)
  
 ### Part 2: [The Risk Landscape](Risk-Landscape)
 
 Risks are often very similar across different software projects.   And, if you know about them, you can look for them.  This section attempts to break them down for you:
 
- - [The Risk Landscape](Risk-Landscape)
- - [Feature Risk](Feature-Risk)
- - [Communication Risk](Communication-Risk)
- - [Complexity Risk](Complexity-Risk)
- - [Dependency Risk](Dependency-Risk)
- - [Scarcity Risk](Scarcity-Risk)
- - [Deadline Risk](Deadline-Risk)
- - [Software Dependency Risk](Software-Dependency-Risk)
- - [Process Risk](Process-Risk)
- - [Boundary Risk](Boundary-Risk)
- - [Agency Risk](Agency-Risk) 
- - [Coordination Risk](Coordination-Risk)
- - [Map And Territory Risk](Map-And-Territory-Risk)
- - [Operational Risk](Operational-Risk)
- - [Staging And Classifying](Staging-And-Classifying)
+ - [The Risk Landscape](https://riskfirst.org/Risk-Landscape)
+ - [Feature Risk](https://riskfirst.org/Feature-Risk)
+ - [Communication Risk](https://riskfirst.org/Communication-Risk)
+ - [Complexity Risk](https://riskfirst.org/Complexity-Risk)
+ - [Dependency Risk](https://riskfirst.org/Dependency-Risk)
+ - [Scarcity Risk](https://riskfirst.org/Scarcity-Risk)
+ - [Deadline Risk](https://riskfirst.org/Deadline-Risk)
+ - [Software Dependency Risk](https://riskfirst.org/Software-Dependency-Risk)
+ - [Process Risk](https://riskfirst.org/Process-Risk)
+ - [Boundary Risk](https://riskfirst.org/Boundary-Risk)
+ - [Agency Risk](https://riskfirst.org/Agency-Risk) 
+ - [Coordination Risk](https://riskfirst.org/Coordination-Risk)
+ - [Map And Territory Risk](https://riskfirst.org/Map-And-Territory-Risk)
+ - [Operational Risk](https://riskfirst.org/Operational-Risk)
+ - [Staging And Classifying](https://riskfirst.org/Staging-And-Classifying)
  
 ### Part 3: [Practices](Practices)
 
 This part is a discussion of the different practices within Software Development, and how they mitigate and accentuate the different risks.
 
  - Analysis
- - [Coding](Coding)
+ - [Coding](https://riskfirst.org/Coding)
  - Contract
  - Delivery
- - [Design](Design)
+ - [Design](https://riskfirst.org/Design)
  - Documentation
- - [Estimation](Estimates)
- - [On-Site-Customer](On-Site-Customer)
- - [Prioritisation](Prioritisation)
- - [Requirements Capture](Requirements-Capture)
+ - [Estimation](https://riskfirst.org/Estimates)
+ - [On-Site-Customer](https://riskfirst.org/On-Site-Customer)
+ - [Prioritisation](https://riskfirst.org/Prioritisation)
+ - [Requirements Capture](https://riskfirst.org/Requirements-Capture)
  - Real Options
  - Research Spike
  - Review
  - Standards
  - Support
  - Terms-Of-Reference
- - [Testing](Testing)
- - [Tracking](Tracking)
+ - [Testing](https://riskfirst.org/Testing)
+ - [Tracking](https://riskfirst.org/Tracking)
  - Training
  
-### Part 4: [Methodologies](Methodologies)
+### Part 4: [Methodologies](https://riskfirst.org/Methodologies)
 
 A more in-depth look at software methodologies and how their chosen practices reflect their position on what the most critical risks are. 
 
- - [Introduction](Methodologies)
- - [Waterfall](Waterfall)
+ - [Introduction](https://riskfirst.org/Methodologies)
+ - [Waterfall](https://riskfirst.org/Waterfall)
  - Extreme Programming
  - Scrum
  - Lean
@@ -110,17 +114,17 @@ A more in-depth look at software methodologies and how their chosen practices re
 A more light-hearted collection of blog posts related to the software development process, aiming to use what we've learnt in real-life contexts.
 
  - Case Study
- - [Regression Testing](Regression-Testing)
+ - [Regression Testing](https://riskfirst.org/Regression-Testing)
  - Minimizing The Downside
- - [Issue Tracking](Issue-Tracking)
+ - [Issue Tracking](https://riskfirst.org/Issue-Tracking)
  - Surfacing Risks
- - [Silver Bullets](Silver-Bullets)
- - [Stories Of Failure](Stories-Of-Failure)
+ - [Silver Bullets](https://riskfirst.org/Silver-Bullets)
+ - [Stories Of Failure](https://riskfirst.org/Stories-Of-Failure)
 
 ### Glossary Of Terms
 
- - [Glossary](Glossary)
- - [Glossary Of Risk Types](Glossary-Of-Risk-Types)
+ - [Glossary](https://riskfirst.org/Glossary)
+ - [Glossary Of Risk Types](https://riskfirst.org/Glossary-Of-Risk-Types)
  
   
 <hr />
