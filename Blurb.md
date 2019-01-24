@@ -12,7 +12,7 @@ The Risk-First perspective is that all of these practices and methodologies have
 
 Risk-First makes the case that better understanding the nature of these risks is critical to building software in the complex, interconnected domain we work in.  
 
-Visit **riskfirst.org** for more details.
+Visit [riskfirst.org](https://riskfirst.org) for more details.
 
 ## About _The Menagerie_
 
