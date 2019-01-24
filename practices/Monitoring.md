@@ -1,7 +1,1 @@
-![Under Construction](images/state/uc.png)
-
-
-monitoring and measurement.
-
-
-pro
+Please note this content has now been migrated to **GitHub Pages**.  Please follow this link: [https://riskfirst.org/Monitoring](https://riskfirst.org/Monitoring).

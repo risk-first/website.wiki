@@ -1,8 +1,1 @@
-![Under Construction](images/state/uc.png)
-
-Should this be part of specification?
-
-
-
-Definition of Done
-
+Please note this content has now been migrated to **GitHub Pages**.  Please follow this link: [https://riskfirst.org/Standards](https://riskfirst.org/Standards).
