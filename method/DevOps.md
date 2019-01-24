@@ -1,4 +1,1 @@
-![Under Construction](images/state/uc.png)
-
-
-Continuous Delivery (https://devops.com/often-release-continuous-delivery/)
+Please note this content has now been migrated to **GitHub Pages**.  Please follow this link: [https://riskfirst.org/DevOps](https://riskfirst.org/DevOps).

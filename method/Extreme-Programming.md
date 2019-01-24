@@ -1,4 +1,1 @@
-![Under Construction](images/state/uc.png)
-
-
-31. (Mo's Law of Evolutionary Development) You can't get to the moon by climbing successively taller trees.   http://spacecraft.ssl.umd.edu/akins_laws.html
+Please note this content has now been migrated to **GitHub Pages**.  Please follow this link: [https://riskfirst.org/Extreme-Programming](https://riskfirst.org/Extreme-Programming).

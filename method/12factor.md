@@ -1,11 +1,1 @@
-![Under Construction](images/state/uc.png)
-
-
-
-
-
-Why do I differ from 12 factor?
-
-
-
-Configuration risk
+Please note this content has now been migrated to **GitHub Pages**.  Please follow this link: [https://riskfirst.org/12factor](https://riskfirst.org/12factor).

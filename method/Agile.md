@@ -1,5 +1,1 @@
-![Under Construction](images/state/uc.png)
-
-Lean
-Scrum
-XP
+Please note this content has now been migrated to **GitHub Pages**.  Please follow this link: [https://riskfirst.org/Agile](https://riskfirst.org/Agile).

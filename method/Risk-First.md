@@ -1,6 +1,1 @@
-![Under Construction](images/state/uc.png)
-
-
-minimize the downside, as
-
-- As espoused by Richard Branson
+Please note this content has now been migrated to **GitHub Pages**.  Please follow this link: [https://riskfirst.org/Risk-First](https://riskfirst.org/Risk-First).

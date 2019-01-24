@@ -1,8 +1,1 @@
-![Under Construction](images/state/uc.png)
-
-
-
-Deming's PDCA vs our model
-
-
-Lean is about [Technical Debt]() when its about software.
+Please note this content has now been migrated to **GitHub Pages**.  Please follow this link: [https://riskfirst.org/Lean](https://riskfirst.org/Lean).

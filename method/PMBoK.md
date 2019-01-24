@@ -1,9 +1,1 @@
-![Under Construction](images/state/uc.png)
-
-
-critical path
-
-Terms of reference / WinWin Boehm
-
-
-Bureaucratic risk - testing plans etc.
+Please note this content has now been migrated to **GitHub Pages**.  Please follow this link: [https://riskfirst.org/PMBoK](https://riskfirst.org/PMBoK).
