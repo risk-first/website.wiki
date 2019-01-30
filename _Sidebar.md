@@ -13,4 +13,4 @@
 
 - **[Click here for details.](https://riskfirst.org/The-Menagerie)**
 
-[![Book](images/Cover_Image_Bordered.png)](http://a.co/d/eESl9HH)
+[![Book](https://riskfirst.org/images/Cover_Image_Bordered.png)](http://a.co/d/eESl9HH)
